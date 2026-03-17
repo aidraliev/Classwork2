@@ -18,7 +18,7 @@ function App() {
     if (!data?.users) {
       return [];
     }
-    
+
 		if (minAge.trim() === '') {
 			return data.users
 		}
@@ -29,7 +29,7 @@ function App() {
 		}
 
 		return data.users.filter(user => user.age >= parsedAge)
-	}, [data.users, minAge])
+	}, [data?.users, minAge])
 
 
   if (loading) return <div>loading...</div>
